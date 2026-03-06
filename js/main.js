@@ -38,7 +38,7 @@ mobileMenu.querySelectorAll('a').forEach(link => {
   });
 });
 
-// Formspree AJAX submission
+// FormSubmit.co AJAX submission
 const contactForm = document.getElementById('contact-form');
 const formSuccess = document.getElementById('form-success');
 if (contactForm) {

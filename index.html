@@ -58,7 +58,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a href="#" class="logo-link" aria-label="Selvaggio Insurance Services Home">
-        <img src="assets/images/logo-small.jpg" alt="Selvaggio Insurance Services Logo" class="logo-img">
+        <img src="assets/images/logo-small.jpg" alt="Selvaggio Insurance Services Logo" class="logo-img" width="266" height="167">
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="nav-list">
@@ -162,7 +162,7 @@
   <section class="about" id="about">
     <div class="container about-inner">
       <div class="about-image reveal">
-        <img src="assets/images/request-consultation.jpg" alt="Request a consultation with Selvaggio Insurance Services">
+        <img src="assets/images/request-consultation.jpg" alt="Request a consultation with Selvaggio Insurance Services" width="280" height="184" loading="lazy">
       </div>
       <div class="about-text reveal">
         <span class="section-label">About Erica</span>
@@ -260,7 +260,10 @@
         </div>
       </div>
       <div class="contact-form-wrap reveal">
-        <form action="https://formspree.io/f/xeoqkdvb" method="POST" class="contact-form" id="contact-form">
+        <form action="https://formsubmit.co/erica@selvaggioinsurance.com" method="POST" class="contact-form" id="contact-form">
+          <input type="hidden" name="_subject" value="New Insurance Inquiry from Website">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://selvaggio-insurance-site.vercel.app/?sent=true">
           <div class="form-group">
             <label for="name">Full Name</label>
             <input type="text" id="name" name="name" required placeholder="Your name">
@@ -305,7 +308,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/images/logo-small.jpg" alt="Selvaggio Insurance Services" class="footer-logo">
+        <img src="assets/images/logo-small.jpg" alt="Selvaggio Insurance Services" class="footer-logo" width="266" height="167" loading="lazy">
         <p>Selvaggio Insurance Services, LLC (SIS™)<br>A Trusted California Insurance Agency Since 2005</p>
       </div>
       <div class="footer-links">
