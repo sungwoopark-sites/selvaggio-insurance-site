@@ -1,0 +1,65 @@
+{
+  "business_name": "Selvaggio Insurance Services, LLC",
+  "brand_name": "SIS™",
+  "phone": "(714) 969-6032",
+  "email": "erica@selvaggioinsurance.com",
+  "address": "18600 Main Street, Huntington Beach, CA 92648",
+  "hours": null,
+  "founded": "2005",
+  "license": "License #OE81074",
+  "founder": "Erica Selvaggio Ferrari",
+  "description": "A trusted California Insurance Agency specializing in assisting small businesses ranging from one employee to 100+ employees. The agency emphasizes personalized service with a hands-on approach from a single point of contact.",
+  "services": [
+    "Employee Benefits",
+    "Life Insurance",
+    "Long Term Care",
+    "Disability Insurance",
+    "Medicare",
+    "Healthcare Reform consulting"
+  ],
+  "about_text": "Erica Selvaggio Ferrari founded Selvaggio Insurance Services, LLC (SIS™) in 2005. Erica holds a business degree with HR emphasis from University of the Pacific in Stockton, CA. She initially worked as a Retail Manager, then transitioned to Human Resources and recruiting within the restaurant industry, where she gained expertise in group health insurance benefits. Her career path led her to recognize that many companies need guidance evaluating their insurance coverage and finding optimal solutions. This insight prompted her to establish her independent brokerage practice.",
+  "testimonials": [
+    {
+      "name": "Michael",
+      "quote": "When I needed to find the best value in medical benefits for my company, I turned to Erica to make that happen."
+    },
+    {
+      "name": "Kris",
+      "quote": "Thanks both of you – I truly appreciate the customer service that we received from both of your efforts!!"
+    },
+    {
+      "name": "Renee",
+      "quote": "Erica is a terrific advocate for her clients. She's caring, honest and hard working!"
+    },
+    {
+      "name": "Jaime",
+      "quote": "Erica's expertise, integrity and helpfulness are so outstanding that I refer Erica every chance I get."
+    },
+    {
+      "name": "Lacey",
+      "quote": "Erica is an expert at what she does and I highly recommend her services."
+    }
+  ],
+  "credentials": [
+    "Covered California Broker",
+    "California License #OE81074",
+    "Member: Association of Health Underwriters (NAHU)"
+  ],
+  "social_links": {
+    "linkedin": "https://www.linkedin.com/company/selvaggio-insurance-services/",
+    "facebook": "https://www.facebook.com/insurewitherica/"
+  },
+  "brand_colors": {
+    "primary": "#1a3a5c",
+    "secondary": "#2e7d9b",
+    "accent": "#f0a500"
+  },
+  "images_downloaded": [
+    "assets/images/logo.jpg",
+    "assets/images/logo-small.jpg",
+    "assets/images/healthcare-reform.jpg",
+    "assets/images/request-consultation.jpg",
+    "assets/images/client-testimonials.jpg"
+  ],
+  "original_url": "https://www.insurewitherica.com/"
+}
